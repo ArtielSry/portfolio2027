@@ -4,11 +4,11 @@ export default function ProfilePicture({
   alt = "Retrato de Soraya Artiel",
   className = "",
 }) {
-  const desktopSrc = src || "/assets/public/artiel-pic-profile.png";
+  const desktopSrc = src || "/portfolio2027/assets/public/artiel-pic-profile.png";
   const mobileSrc =
     responsiveSrc ||
     src ||
-    "/assets/public/artiel-soraya-web-designer-responsive.webp";
+    "/portfolio2027/assets/public/artiel-soraya-web-designer-responsive.webp";
 
   return (
     <div className={`section-profile-picture ${className}`.trim()}>

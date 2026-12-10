@@ -7,14 +7,14 @@ import { projects } from "../data/projects.jsx";
 {/* Función para generar rutas de frames SVG 
 const featuredFrames = Array.from(
   { length: 9 },
-  (_, i) => `/assets/featured-svg/featured-svg-${i + 1}.svg`
+  (_, i) => `/portfolio2027/assets/featured-svg/featured-svg-${i + 1}.svg`
 );
 
 */}
 
 
 const frames = (folder, prefix, count) =>
-  Array.from({ length: count }, (_, i) => `/assets/${folder}/${prefix}-${i + 1}.svg`);
+  Array.from({ length: count }, (_, i) => `/portfolio2027/assets/${folder}/${prefix}-${i + 1}.svg`);
 
 
 const featuredFrames = frames("featured-svg", "featured-svg", 4);

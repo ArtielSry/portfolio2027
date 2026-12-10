@@ -1,4 +1,4 @@
-const base = (folder) => `/assets/projects-img/${folder}`;
+const base = (folder) => `/portfolio2027/assets/projects-img/${folder}`;
 const numbered = (folder, prefix, count) =>
   Array.from({ length: count }, (_, i) => `${base(folder)}/${prefix}${i + 1}-preview.png`);
 

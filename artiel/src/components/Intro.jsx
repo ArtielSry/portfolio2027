@@ -1,7 +1,7 @@
 import FrameLoop from "./FrameLoop.jsx";
 
 const frames = (folder, prefix, count) =>
-  Array.from({ length: count }, (_, i) => `/assets/${folder}/${prefix}-${i + 1}.svg`);
+  Array.from({ length: count }, (_, i) => `/portfolio2027/assets/${folder}/${prefix}-${i + 1}.svg`);
 
 const impact = frames("impact-svg", "impact-svg", 6);
 const exclamation = frames("exclamation-svg", "exclamation-svg", 4);
@@ -61,9 +61,9 @@ export default function Intro() {
           </div>
 
           <div className="intro-about-details-third">
-             <p>
-              For new projects:{" "}
-              <a href="mailto:artielsoraya@gmail.com">artielsoraya@gmail.com</a>
+             <p className="cv-download">
+            
+              <a href={`${import.meta.env.BASE_URL}CV-SorayaArtiel-Designer.pdf`} download="CV-Soraya-DesignerUX/UI.pdf">Download CV</a>
             </p>
             <ul>
               <li>UX/UI Design</li>

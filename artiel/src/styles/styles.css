@@ -42,7 +42,7 @@ body {
   background-color: var(--bg);
   width: 100vw;
   height: 100vh;
- /* cursor: url("/assets/public/cursor-artielstudio.svg"), auto; */
+ /* cursor: url("/portfolio2027/assets/public/cursor-artielstudio.svg"), auto; */
 }
 
 body.splash-active {
@@ -50,7 +50,7 @@ body.splash-active {
 }
 
 a {
-  cursor: url("/assets/cursor-active-art.png"), auto !important;
+  cursor: url("/portfolio2027/assets/cursor-active-art.png"), auto !important;
 }
 
 
@@ -59,7 +59,7 @@ a {
 
 @font-face {
   font-family: "Outfit";
-  src: url("/assets/Outfit/Outfit-ExtraBold.woff2") format("woff2");
+  src: url("/portfolio2027/assets/Outfit/Outfit-ExtraBold.woff2") format("woff2");
   font-weight: 800;
   font-style: normal;
   font-display: swap;
@@ -67,22 +67,22 @@ a {
 
 @font-face {
   font-family: DentonCondensed;
-  src: url("/assets/alternative-font/DentonCondensedTest-Regular.otf");
+  src: url("/portfolio2027/assets/alternative-font/DentonCondensedTest-Regular.otf");
 }
 
 @font-face {
   font-family: InstrumentalSerif;
-  src: url("/assets/alternative-font/InstrumentSerif-Italic.ttf");
+  src: url("/portfolio2027/assets/alternative-font/InstrumentSerif-Italic.ttf");
 }
 
 @font-face {
   font-family: BeVietnam;
-  src: url("/assets/Be_Vietnam_Pro/BeVietnamPro-Regular.ttf");
+  src: url("/portfolio2027/assets/Be_Vietnam_Pro/BeVietnamPro-Regular.ttf");
 }
 
 @font-face {
   font-family: BeVietnamSemibold;
-  src: url("/assets/Be_Vietnam_Pro/BeVietnamPro-SemiBold.ttf");
+  src: url("/portfolio2027/assets/Be_Vietnam_Pro/BeVietnamPro-SemiBold.ttf");
 }
 
 
@@ -333,6 +333,7 @@ a {
 .intro-about-details-third {
   width: 40%;
   display: flex;
+  flex-direction: column;
   justify-content: start;
   align-items: start;
   letter-spacing: -0.4px;
@@ -342,6 +343,10 @@ a {
 
 .intro-about-details-third ul {
   list-style: none;
+}
+
+.cv-download {
+  margin-bottom: 2rem;
 }
 
 
@@ -370,6 +375,7 @@ a {
   object-fit: cover;
   will-change: transform;
 }
+
 
 
 /* 7. Featured / Works (título de sección)
@@ -453,7 +459,7 @@ a {
   padding: 10px;
   color: var(--ink);
   text-decoration: none;
-  background-image: url("/assets/public/btn-artiel-studio.svg");
+  background-image: url("/portfolio2027/assets/public/btn-artiel-studio.svg");
   background-position: center;
   background-repeat: no-repeat;
       letter-spacing: -0.4px;

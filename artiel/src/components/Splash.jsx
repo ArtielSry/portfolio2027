@@ -61,7 +61,7 @@ export default function Splash() {
       <div className="splash-subcontainer-artielstudio">
         {/*
         <div className="icon-artiel">
-          <img src="/assets/public/soraya.svg" alt="artiel name" />
+          <img src="/portfolio2027/assets/public/soraya.svg" alt="artiel name" />
         </div>
         */}
 
@@ -75,7 +75,7 @@ export default function Splash() {
             className="artielstudio-logo-splash-video"
           >
             <source
-              src="/assets/public/artielstudio-animation.webm"
+              src="/portfolio2027/assets/public/artielstudio-animation.webm"
               type="video/webm"
             />
             Tu navegador no soporta vídeo en formato WebM.
@@ -84,7 +84,7 @@ export default function Splash() {
 
         {/*
         <div className="icon-studio">
-          <img src="/assets/public/artiel.svg" alt="studio name" />
+          <img src="/portfolio2027/assets/public/artiel.svg" alt="studio name" />
         </div>
         */}
       </div>
