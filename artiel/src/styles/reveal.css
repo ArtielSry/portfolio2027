@@ -1,0 +1,21 @@
+/* Antes inyectado con JS en logic.js (< 1300px) */
+@media (max-width: 1299px) {
+  .project-newversion.is-animated .bg-video-trigger-visual,
+  .project-newversion.is-animated .bg-video-trigger-visual-img {
+    opacity: 1;
+    transform: translateY(0) rotateX(0deg);
+    transition: backdrop-filter 1s, transform 0.5s cubic-bezier(0.25, 0, 0.25, 1), backdrop-filter 0.85s;
+  }
+}
+
+/* Antes inyectado con JS en el <script> inline del HTML (< 900px) */
+@media (max-width: 899px) {
+  .project-newversion.is-animated .project-newversion-visual-bg::after {
+    opacity: 0.7;
+  }
+}
+
+/* Antes: style="cursor: pointer !important" inline en los enlaces */
+.featured-projects-art a {
+  cursor: pointer !important;
+}
