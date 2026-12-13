@@ -1,6 +1,6 @@
 const base = (folder) => `/portfolio2027/assets/projects-img/${folder}`;
 const numbered = (folder, prefix, count) =>
-  Array.from({ length: count }, (_, i) => `${base(folder)}/${prefix}${i + 1}-preview.png`);
+  Array.from({ length: count }, (_, i) => `${base(folder)}/${prefix}${i + 1}-preview.webp`);
 
 export const projects = [
   {
@@ -240,12 +240,12 @@ export const projects = [
     backgrounds: [`${base("sound98-pics")}/bg-sound98.webp`],
     // Los nombres de este proyecto no siguen una numeración regular.
     frames: [
-      "sound1-preview.png",
-      "sound981-preview.png",
-      "sound2-preview.png",
-      "sound3-preview.png",
-      "sound4-preview.png",
-      "sound5-preview.png",
+      "sound1-preview.webp",
+      "sound981-preview.webp",
+      "sound2-preview.webp",
+      "sound3-preview.webp",
+      "sound4-preview.webp",
+      "sound5-preview.webp",
     ].map((file) => `${base("sound98-pics")}/${file}`),
     title: "SOUND98",
     role: "Web design",
